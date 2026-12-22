@@ -1,0 +1,233 @@
+/* The old company site's press release, /press-release.html (runbook Stage 1,
+ * item 12), kept word for word as a dated record of 26 March 2026.
+ *
+ * The page came with the old site's styles.css and Google Fonts, which this
+ * site doesn't carry and its Content-Security-Policy refuses, and with two
+ * inline style attributes, which it refuses too. Its look is here instead: the
+ * old page's layout, in the site's ink and blue, set in the reader's own
+ * system font, as /privacy.css sets the privacy policy. Nothing is loaded from
+ * here, no font and no image. */
+
+:root {
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fcfeff;
+  color: #1a1c1f;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+a {
+  color: #185ba1;
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #185ba1;
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* The header: the wordmark, and the links that went to the old home page's
+ * sections. */
+.site-header {
+  border-bottom: 1px solid #dde1e6;
+}
+
+.nav-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Was the link's inline style: the wordmark keeps the heading's colour, unlined. */
+.logo a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: #1a1c1f;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav-menu a:hover {
+  text-decoration: underline;
+}
+
+.nav-menu a.btn-primary {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #185ba1;
+  color: #ffffff;
+}
+
+/* The old site's script opened the menu on a phone; there is none here, so
+ * the menu always shows, wrapping as it must, and the button that did nothing
+ * would only mislead. */
+.mobile-menu-toggle {
+  display: none;
+}
+
+/* The release. The old header was fixed, and the article's inline 80px top
+ * margin cleared it; this header scrolls with the page, so padding does. */
+.press-release-article {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+.press-release-article .back-link {
+  display: inline-block;
+  margin-bottom: 32px;
+  color: #5c5e61;
+  font-size: 0.9rem;
+}
+
+.press-release-article h1 {
+  margin: 0 0 16px;
+  font-size: clamp(1.625rem, 1.2rem + 2.5vw, 2.1875rem);
+  line-height: 1.2;
+}
+
+.press-release-article .dateline {
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #dde1e6;
+  font-weight: 600;
+}
+
+.press-release-article h2 {
+  margin: 40px 0 12px;
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+
+.press-release-article p {
+  margin: 0 0 16px;
+  line-height: 1.7;
+}
+
+.press-release-article blockquote {
+  margin: 32px 0;
+  padding: 20px 28px;
+  border-left: 4px solid #185ba1;
+  background: #f1f4f8;
+}
+
+.press-release-article blockquote p {
+  font-style: italic;
+}
+
+.press-release-article blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.press-release-contacts {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid #dde1e6;
+}
+
+.press-release-contacts h2 {
+  margin: 24px 0 8px;
+  font-size: 1.1rem;
+}
+
+.press-release-contacts p {
+  margin-bottom: 8px;
+}
+
+/* The footer. */
+.site-footer {
+  padding: 48px 0 32px;
+  border-top: 1px solid #dde1e6;
+  background: #f4f6f8;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.footer-column h3,
+.footer-column h4 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+}
+
+.footer-column p {
+  margin: 0;
+  color: #5c5e61;
+}
+
+.footer-column ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-column li {
+  margin: 0 0 8px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-top: 24px;
+  border-top: 1px solid #dde1e6;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #5c5e61;
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
